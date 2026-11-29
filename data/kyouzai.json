@@ -231,6 +231,17 @@
       "desc": "クリーチャーで攻撃するとき、相手に問題をぶつけるカード対戦。正解されると攻撃力が半分。iPad2台でオンライン対戦、CPUと練習も。試合のあとパックでカードを集めてデッキを組む。",
       "url": "https://kyouzai-lab.github.io/manabi-duel/",
       "image": "shots/manabi-duel.webp"
+    },
+    {
+      "id": "yomi-battle",
+      "title": "よみバトル",
+      "kind": "クラスで遊ぶ",
+      "subjects": ["国語"],
+      "grades": [4, 5, 6],
+      "unit": "漢字の読み",
+      "desc": "近づいてくる漢字の敵を、正しい読みを打って倒す1人用ゲーム。まちがえた漢字は「にがて」としてボスで出てくる。レベル上げ・アイテム・★3つつき。",
+      "url": "https://kyouzai-lab.github.io/yomi-battle/",
+      "image": "shots/yomi-battle.webp"
     }
   ]
 }
