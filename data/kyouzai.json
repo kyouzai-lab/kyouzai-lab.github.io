@@ -220,6 +220,17 @@
       "desc": "走りながら英単語をえらび、障害物の前で正解ならその音声と同時にジャンプ。絵→ことば／音→絵の2モード・13体のキャラ・クラスランキングつき。",
       "url": "https://kyouzai-lab.github.io/eigo-run/",
       "image": "shots/eigo-run.webp"
+    },
+    {
+      "id": "manabi-duel",
+      "title": "マナビデュエル",
+      "kind": "クラスで遊ぶ",
+      "subjects": ["国語", "算数", "社会", "理科"],
+      "grades": [6],
+      "unit": "4教科のふりかえり",
+      "desc": "クリーチャーで攻撃するとき、相手に問題をぶつけるカード対戦。正解されると攻撃力が半分。iPad2台でオンライン対戦、CPUと練習も。試合のあとパックでカードを集めてデッキを組む。",
+      "url": "https://kyouzai-lab.github.io/manabi-duel/",
+      "image": "shots/manabi-duel.webp"
     }
   ]
 }
