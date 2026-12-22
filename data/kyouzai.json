@@ -253,6 +253,17 @@
       "desc": "性別と学年をえらんで記録を入れると、全国平均とくらべた結果と段階がグラフですぐわかる。",
       "url": "https://kyouzai-lab.github.io/tairyoku-test/",
       "image": "shots/tairyoku-test.webp"
+    },
+    {
+      "id": "eigo-narabikae",
+      "title": "英文法 ならびかえトレーニング",
+      "kind": "授業で使う",
+      "subjects": ["外国語"],
+      "grades": [],
+      "unit": "中学英語の文法",
+      "desc": "中学生向け。かっこの中の単語をタップして正しい英文を組み立てる。単元ごと・レベルごとにえらべる258問。まちがえた問題はあとでやり直せる。",
+      "url": "https://kyouzai-lab.github.io/eigo-narabikae/",
+      "image": "shots/eigo-narabikae.webp"
     }
   ]
 }
