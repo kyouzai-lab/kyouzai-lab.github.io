@@ -242,6 +242,17 @@
       "desc": "近づいてくる漢字の敵を、正しい読みを打って倒す1人用ゲーム。まちがえた漢字は「にがて」としてボスで出てくる。レベル上げ・アイテム・★3つつき。",
       "url": "https://kyouzai-lab.github.io/yomi-battle/",
       "image": "shots/yomi-battle.webp"
+    },
+    {
+      "id": "tairyoku-test",
+      "title": "全国体力テスト 結果チェック",
+      "kind": "授業の道具",
+      "subjects": ["体育"],
+      "grades": [4, 5, 6],
+      "unit": "新体力テスト",
+      "desc": "性別と学年をえらんで記録を入れると、全国平均とくらべた結果と段階がグラフですぐわかる。",
+      "url": "https://kyouzai-lab.github.io/tairyoku-test/",
+      "image": "shots/tairyoku-test.webp"
     }
   ]
 }

@@ -282,7 +282,7 @@ footer .sp{flex:1}
     syncFilters(); render();
   }
 
-  fetch("data/kyouzai.json?v=21", { cache: "no-cache" })
+  fetch("data/kyouzai.json?v=22", { cache: "no-cache" })
     .then((r) => r.json())
     .then((data) => {
       items = (data.items || []).map((it) => ({ subjects: [], grades: [], ...it }));
