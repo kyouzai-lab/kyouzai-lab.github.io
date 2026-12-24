@@ -1,6 +1,8 @@
 # 教材ラボ（仮）
 
-kyouzai-lab の教材一覧サイト。https://kyouzai-lab.github.io/
+kyouzai-lab の教材一覧サイト。
+
+一覧は `tana-taajyqaz5m/` フォルダの中（トップは何もないページ。子どもが URL をけずっても一覧に行かないようにするため）。下の `shots/`・`data/`・`index.html` はこのフォルダの中のもの。
 
 ## 教材を足すとき
 
