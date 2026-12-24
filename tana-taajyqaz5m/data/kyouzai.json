@@ -253,6 +253,17 @@
       "desc": "中学生向け。かっこの中の単語をタップして正しい英文を組み立てる。単元ごと・レベルごとにえらべる258問。まちがえた問題はあとでやり直せる。",
       "url": "https://kyouzai-lab.github.io/eigo-narabikae/",
       "image": "shots/eigo-narabikae.webp"
+    },
+    {
+      "id": "kotoba-tori",
+      "title": "ことばとり",
+      "kind": "クラスで遊ぶ",
+      "subjects": ["国語"],
+      "grades": [6],
+      "unit": "言葉あつめ",
+      "desc": "画面いっぱいのひらがなをなぞって言葉を作り、2〜4人で取り合う対戦ゲーム。使った文字は全員の画面から消える。長い言葉ほど高得点。1試合3分。コンピューターとも対戦できる。",
+      "url": "https://kyouzai-lab.github.io/kotoba-tori/",
+      "image": "shots/kotoba-tori.webp"
     }
   ]
 }
